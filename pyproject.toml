@@ -8,5 +8,6 @@ dependencies = [
     "matplotlib>=3.10.6",
     "pandas>=2.3.2",
     "plotly>=6.3.0",
+    "python-dotenv>=1.1.1",
     "streamlit>=1.49.1",
 ]
